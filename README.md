@@ -2,7 +2,7 @@
 
 > **Product Design · Snap-Fit Design · FDM Prototyping · Iterative Development**
 
-A small snap-on clip that attaches to bike gear paddle pins (the metal rod the foot presses when changing gears) to prevent the metal edge from leaving rubber marks or impressions on shoe soles. Designed and iterated entirely via FDM 3D printing.
+A small snap-on clip that attaches to bike gear paddle pins (the rubber sleeve the foot presses when changing gears) to prevent the rubber from leaving marks or impressions on the shoe. Designed and iterated entirely via FDM 3D printing.
 
 ---
 
@@ -10,7 +10,7 @@ A small snap-on clip that attaches to bike gear paddle pins (the metal rod the f
 
 | Item | Detail |
 |---|---|
-| **Problem** | Metal gear paddle pins leave rubber marks on shoe soles |
+| **Problem** | Rubber gear paddle pins leave black marks on shoes |
 | **Solution** | Snap-on plastic guard clipping over the paddle pin |
 | **Manufacturing** | FDM 3D printed (PLA) |
 | **Attachment** | Tool-free snap-fit — no screws, no adhesive |
@@ -20,13 +20,13 @@ A small snap-on clip that attaches to bike gear paddle pins (the metal rod the f
 
 ## The Problem
 
-Standard bicycle gear paddle pins are bare metal rods. On every gear change, the shoe sole presses directly against the metal edge — leaving permanent rubber scuff marks over time, particularly on soft-soled shoes. No off-the-shelf solution exists for this specific problem.
+Standard motorcycle gear paddle pins are hard rubber. With every gear change, the shoe lifts the rubber sleeve — leaving permanent rubber scuff marks on the left shoe over time. No off-the-shelf solution exists for this specific problem.
 
 ---
 
 ## Design
 
-A compact C-shaped clip with an internal bore sized to the standard gear paddle pin diameter. A snap-fit gap on one side allows it to be pressed on and off by hand without tools. The outer surface is smooth plastic — eliminating metal-to-rubber contact.
+A compact C-shaped clip with an internal bore sized to the standard gear paddle pin diameter. A snap-fit gap on one side allows it to be pressed on and off by hand without tools. The outer surface is textured plastic — eliminating fabric-to-rubber contact.
 
 **Critical design constraint:** the snap gap must be tuned carefully:
 - Too narrow → hard to install, risk of cracking on assembly
