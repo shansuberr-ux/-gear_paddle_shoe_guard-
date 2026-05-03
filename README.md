@@ -37,11 +37,10 @@ A compact C-shaped clip with an internal bore sized to the standard gear paddle 
 
 ## Gallery
 
-| Iteration 1 | Iteration 2 | Iteration 3 | Iteration 4 |
-|---|---|---|---|
-| ![v1](images/WhatsApp%20Image%202026-05-02%20at%2018.48.29.jpeg) | ![v2](images/WhatsApp%20Image%202026-05-02%20at%2018.48.31.jpeg) | ![v3](images/WhatsApp%20Image%202026-05-02%20at%2018.48.32.jpeg) | ![v4](images/WhatsApp%20Image%202026-05-02%20at%2018.48.33.jpeg) |
+| Physical part | Clipped onto a gear paddle|
+|---|---|
+| ![3D printed Part](https://github.com/shansuberr-ux/-gear_paddle_shoe_guard-/blob/main/paddle%20guard.jpeg) | ![Clipped on](https://github.com/shansuberr-ux/-gear_paddle_shoe_guard-/blob/main/paddle%20guard.jpeg) |
 
-The progression across iterations refined snap gap geometry, wall thickness, and internal bore fit. The iteration story shows the design-test-refine cycle typical of real product development.
 
 ---
 
